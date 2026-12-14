@@ -1609,3 +1609,43 @@ body.lf-mbar-on .msg-fab { bottom: 88px; }
 .lf-dod-strip strong { font-family: var(--font-display); font-weight: 800; }
 .lf-dod-strip__dates span { display: inline-block; background: var(--c-yellow); border-radius: var(--r-pill); padding: 3px 11px; margin: 0 3px; font-weight: 700; }
 .lf-dod-strip a { font-weight: 700; color: var(--c-blue-deep); }
+
+/* ───── Dny otevřených dveří v2 — jako skolaflow.cz (14. 12. 2026) */
+/* tři cesty 01/02/03 — číslování přes počítadlo, po skončení DOD se samo přečísluje */
+.lf-paths-wrap { counter-reset: lfpath; }
+.lf-path { counter-increment: lfpath; position: relative; }
+.lf-path::before {
+  content: counter(lfpath, decimal-leading-zero);
+  position: absolute; top: 22px; right: 26px;
+  font-family: var(--font-display); font-weight: 800; font-size: 1.6rem;
+  color: var(--c-blue-deep); opacity: 0.18; line-height: 1;
+}
+.lf-dod { margin: 0 0 var(--space-md); box-shadow: var(--sh-hard-yellow), 0 0 0 2px var(--c-blue-deep); }
+.lf-dod__pick { display: flex; flex-direction: column; gap: 10px; }
+.lf-dod__label {
+  font-family: var(--font-display); font-weight: 800; font-size: var(--fs-xs);
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-blue-deep);
+}
+.lf-dod__dates li { border: 0; padding: 0; background: none; }
+.lf-dod__slot {
+  width: 100%; text-align: left; cursor: pointer; font: inherit;
+  border: 2px solid var(--c-blue-deep); border-radius: 14px;
+  padding: 14px 16px; background: var(--c-cream);
+  display: flex; flex-direction: column; gap: 2px;
+  transition: background .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.lf-dod__slot:hover, .lf-dod__slot:focus-visible { background: var(--c-yellow); transform: translate(-2px, -2px); box-shadow: 3px 3px 0 0 var(--c-blue-deep); }
+.lf-dod__slot strong { font-family: var(--font-display); font-weight: 800; font-size: var(--fs-xl); color: var(--c-blue-deep); line-height: 1.1; }
+.lf-dod__slot span { font-size: var(--fs-sm); color: var(--c-muted); }
+.lf-dod__text button.btn { align-self: flex-start; }
+
+/* vyskakovací okno: DOD nahoře, FFR pod ním */
+.lf-promo__dod-date { margin: 0 0 6px; font-size: var(--fs-base); color: var(--c-muted); }
+.lf-promo__dod-date strong { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; color: var(--lf-ink, var(--c-blue-deep)); }
+.lf-promo__dod-more { margin: 0; font-size: var(--fs-sm); color: var(--c-muted); }
+.lf-promo__dod-more span { display: inline-block; margin: 4px 4px 0 0; padding: 2px 10px; border-radius: var(--r-pill); background: var(--c-yellow); color: var(--c-blue-deep); font-weight: 700; }
+.lf-promo__dod .lf-promo__actions { margin-top: 18px; }
+.lf-promo__dod + .lf-promo__ffr { margin-top: 26px; padding-top: 22px; border-top: 2px dashed var(--c-border); }
+.lf-promo__dod + .lf-promo__ffr .lf-promo__title { font-size: 1.35rem; }
+.lf-promo__dod + .lf-promo__ffr .lf-promo__lead { display: none; }
+.lf-promo__dod + .lf-promo__ffr .lf-promo__actions { display: none; }

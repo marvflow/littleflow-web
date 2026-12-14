@@ -81,9 +81,9 @@
       var key = ZAJEM[z];
       var sel = form.querySelector('select[name="zajem"]');
       if (key && sel && !sel.value) {
-        Array.prototype.forEach.call(sel.options, function (o, idx) {
-          if (o.getAttribute('data-lead') === key) sel.selectedIndex = idx;
-        });
+        for (var i = 0; i < sel.options.length; i++) {
+          if (sel.options[i].getAttribute('data-lead') === key) { sel.selectedIndex = i; break; }
+        }
       }
     });
   }

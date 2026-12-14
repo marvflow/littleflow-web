@@ -52,7 +52,7 @@
   </script>
   <link rel="stylesheet" href="../assets/css/cmp.css?v=20261009-1543">
   <link rel="stylesheet" href="../assets/css/flow.css?v=20261009-1543">
-  <link rel="stylesheet" href="../assets/css/little-flow.css?v=202612141830">
+  <link rel="stylesheet" href="../assets/css/little-flow.css?v=202612141930">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -79,8 +79,8 @@
   </script>
   <!-- noscript pixel záměrně není: bez JS nejde ověřit souhlas s cookies -->
   <!-- End Meta Pixel Code -->
-  <script defer src="../assets/js/lf-utm.js?v=202612141830"></script>
-  <script defer src="../assets/js/lf-dod.js?v=202612141830"></script>
+  <script defer src="../assets/js/lf-utm.js?v=202612141930"></script>
+  <script defer src="../assets/js/lf-dod.js?v=202612141930"></script>
   <script defer src="../assets/js/lf-ads.js?v=202610261010"></script>
 </head>
 <body>
@@ -197,7 +197,7 @@
           </p>
         </article>
       </div>
-      <p class="lf-dod-strip" data-dod><strong>Open Days</strong> <span class="lf-dod-strip__dates"><span data-dod-date="2027-01-19T17:00">19 Jan</span><span data-dod-date="2027-01-26T17:00">26 Jan</span><span data-dod-date="2027-02-08T17:00">8 Feb</span><span data-dod-date="2027-02-15T17:00">15 Feb</span></span> <span class="lf-dod-strip__time">always at 5 PM</span> <a href="#open-days">More →</a></p>
+      <p class="lf-dod-strip" data-dod><strong>Open Days</strong> <span class="lf-dod-strip__dates"><span data-dod-date="2027-01-19T17:00">19 Jan</span><span data-dod-date="2027-01-26T17:00">26 Jan</span><span data-dod-date="2027-02-08T17:00">8 Feb</span><span data-dod-date="2027-02-15T17:00">15 Feb</span></span> <span class="lf-dod-strip__time">always at 17:00</span> <a href="#open-days">More →</a></p>
     </div>
   </section>
 
@@ -501,16 +501,35 @@
   </section>
 
   <!-- NÁVŠTĚVA — Experience Morning + Káva s ředitelkou -->
-  <section class="section" id="visit-detail">
+  <section class="section lf-paths-wrap" id="visit-detail">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Come and see for yourself</span>
         <h2 class="h-section">Meet us in <em class="h-em">a real morning</em>.</h2>
-        <p class="lead text-center" style="margin-inline:auto;">Two regular ways to get to know Little FLOW — with your child, or over coffee on your own.</p>
+        <p class="lead text-center" style="margin-inline:auto;">Pick what suits you — with your child, or over coffee on your own.</p>
       </div>
 
-      <div class="visit-grid">
-        <article class="visit-card visit-card--primary" id="experience-morning">
+            <!-- 01 DEN OTEVŘENÝCH DVEŘÍ — jako skolaflow.cz; minulé termíny schová assets/js/lf-dod.js -->
+      <article class="lf-dod lf-path" id="open-days" data-dod>
+        <div class="lf-dod__text">
+          <span class="visit-card__when">always at 17:00</span>
+          <h3>Open Day</h3>
+          <p>For parents and children. Walk through the kindergarten, meet the team and ask anything. Places are limited, so sign up early.</p>
+          <button type="button" class="btn btn-primary btn-sm" data-dod-pick="next">Book a place →</button>
+        </div>
+        <div class="lf-dod__pick">
+          <span class="lf-dod__label">Choose a date</span>
+          <ul class="lf-dod__dates">
+          <li data-dod-date="2027-01-19T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-01-19"><strong>19 Jan</strong><span>Tue · 17:00</span></button></li>
+          <li data-dod-date="2027-01-26T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-01-26"><strong>26 Jan</strong><span>Tue · 17:00</span></button></li>
+          <li data-dod-date="2027-02-08T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-02-08"><strong>8 Feb</strong><span>Mon · 17:00</span></button></li>
+          <li data-dod-date="2027-02-15T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-02-15"><strong>15 Feb</strong><span>Mon · 17:00</span></button></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="visit-grid lf-paths">
+        <article class="visit-card visit-card--primary lf-path" id="experience-morning">
           <span class="visit-card__when">every Thursday · 8:30 — 10:30</span>
           <h3>Experience Morning</h3>
           <p>Your child joins the group and takes part in a normal Little FLOW morning — the project block, the rituals, the teachers. You see how we work instead of hearing about it.</p>
@@ -521,7 +540,7 @@
           </ul>
           <a href="#form" class="btn btn-primary btn-sm">Book an Experience Morning →</a>
         </article>
-        <article class="visit-card" id="kava">
+        <article class="visit-card lf-path" id="kava">
           <span class="visit-card__when">every Monday · 10:00 — 11:30</span>
           <h3>Coffee with Management</h3>
           <p>An unhurried conversation with the kindergarten leadership — the programme, admissions, adaptation, fees. For parents who want detail before bringing their child along.</p>
@@ -535,21 +554,6 @@
         </article>
       </div>
 
-      <!-- DNY OTEVŘENÝCH DVEŘÍ — minulé termíny schová assets/js/lf-dod.js -->
-      <article class="lf-dod" id="open-days" data-dod>
-        <div class="lf-dod__text">
-          <span class="visit-card__when">always at 5 PM</span>
-          <h3>Open Days</h3>
-          <p>Come and see Little FLOW in the afternoon — the whole family is welcome. We will show you around and answer your questions.</p>
-          <a href="#form" class="btn btn-primary btn-sm">Let us know you are coming →</a>
-        </div>
-        <ul class="lf-dod__dates">
-          <li data-dod-date="2027-01-19T17:00"><strong>19 Jan</strong><span>Tuesday</span></li>
-          <li data-dod-date="2027-01-26T17:00"><strong>26 Jan</strong><span>Tuesday</span></li>
-          <li data-dod-date="2027-02-08T17:00"><strong>8 Feb</strong><span>Monday</span></li>
-          <li data-dod-date="2027-02-15T17:00"><strong>15 Feb</strong><span>Monday</span></li>
-        </ul>
-      </article>
     </div>
   </section>
 
@@ -597,11 +601,14 @@
           </div>
         </div>
         <div class="form-field" style="margin-top: var(--space-sm);">
-          <label for="ms-interest">I’m interested in</label>
+          <label for="ms-interest">Preferred date</label>
           <select class="form-select" id="ms-interest" name="zajem" required>
-            <option value="" disabled selected>— Choose —</option>
+            <option value="" disabled selected>Choose a date or meeting type</option>
+            <option data-lead="den_otevrenych_dveri" data-dod-date="2027-01-19T17:00" data-dod-day="2027-01-19">Open Day — Tue 19 January 2027 · 17:00</option>
+            <option data-lead="den_otevrenych_dveri" data-dod-date="2027-01-26T17:00" data-dod-day="2027-01-26">Open Day — Tue 26 January 2027 · 17:00</option>
+            <option data-lead="den_otevrenych_dveri" data-dod-date="2027-02-08T17:00" data-dod-day="2027-02-08">Open Day — Mon 8 February 2027 · 17:00</option>
+            <option data-lead="den_otevrenych_dveri" data-dod-date="2027-02-15T17:00" data-dod-day="2027-02-15">Open Day — Mon 15 February 2027 · 17:00</option>
             <option data-lead="experience_morning">Experience Morning (every Thursday, 8:30 — 10:30)</option>
-            <option data-lead="den_otevrenych_dveri" data-dod-option="2027-01-19T17:00=19 Jan|2027-01-26T17:00=26 Jan|2027-02-08T17:00=8 Feb|2027-02-15T17:00=15 Feb">Open Day (19 Jan, 26 Jan, 8 Feb, 15 Feb, 5 PM)</option>
             <option data-lead="kava_s_vedenim">Coffee with Management (every Monday · 10:00 — 11:30)</option>
             <option data-lead="individualni_schuzka">An individual meeting</option>
             <option data-lead="informace">Just send me information</option>
@@ -685,14 +692,27 @@
 <!-- LF-FOOTER-END -->
 
 <!-- ===== VYSKAKOVACÍ OKNO: FOUNDING FAMILY RATE ===== -->
-<div id="lf-promo" class="lf-promo" hidden data-until="2027-01-31" data-delay="0">
+<div id="lf-promo" class="lf-promo" hidden data-until="2027-02-15" data-delay="0">
   <div class="lf-promo__backdrop" data-promo-close></div>
-  <div class="lf-promo__box" role="dialog" aria-modal="true" aria-labelledby="lf-promo-title">
+  <div class="lf-promo__box" role="dialog" aria-modal="true" aria-labelledby="lf-promo-dod-title lf-promo-title">
     <div class="lf-promo__media">
       <img src="../images/little-flow-ffr.jpg" alt="Children drawing at a table in the Little FLOW playroom" width="900" height="1200" loading="lazy">
     </div>
     <div class="lf-promo__body">
       <button type="button" class="lf-promo__close" data-promo-close aria-label="Close">×</button>
+      <div class="lf-promo__dod" data-dod>
+        <p class="lf-promo__eyebrow">Now enrolling at Little FLOW · 2026/27</p>
+        <h2 id="lf-promo-dod-title" class="lf-promo__title">Come to our <em>Open Day</em>.</h2>
+        <p class="lf-promo__lead">Walk through the kindergarten, meet the team and ask anything. For parents and children.</p>
+        <p class="lf-promo__dod-date"><span>Next date:</span> <strong data-dod-next></strong></p>
+        <p class="lf-promo__dod-more" data-dod-more>More dates: <span data-dod-date="2027-01-19T17:00">Tue 19 Jan</span><span data-dod-date="2027-01-26T17:00">Tue 26 Jan</span><span data-dod-date="2027-02-08T17:00">Mon 8 Feb</span><span data-dod-date="2027-02-15T17:00">Mon 15 Feb</span></p>
+        <p class="lf-promo__fine">Places are limited, so sign up early.</p>
+        <div class="lf-promo__actions">
+          <button type="button" class="btn btn-primary" data-promo-cta data-dod-pick="next">Book a place →</button>
+          <button type="button" class="lf-promo__no" data-promo-close>Not now, thanks</button>
+        </div>
+      </div>
+      <div class="lf-promo__ffr" data-hide-after="2027-01-31">
       <p class="lf-promo__eyebrow">Founding Family Rate · until 31 January 2027</p>
       <h2 id="lf-promo-title" class="lf-promo__title">Special tuition for our <em>founding families</em>.</h2>
       <p class="lf-promo__lead">Our thank-you to the families building Little FLOW with us from the start.</p>
@@ -705,11 +725,12 @@
         <a href="#form" class="btn btn-primary" data-promo-cta>Book a visit →</a>
         <button type="button" class="lf-promo__no" data-promo-close>Not now, thanks</button>
       </div>
+      </div>
       <p class="lf-promo__note">Options for 3 and 4 days a week and the sibling discount are in <a href="skolne">Tuition</a>.</p>
     </div>
   </div>
 </div>
-<script defer src="../assets/js/lf-popup.js?v=202610190947"></script>
+<script defer src="../assets/js/lf-popup.js?v=202612141930"></script>
 
 <script defer src="../assets/js/cmp.js?v=202610141445-1543"></script>
 <script src="../assets/js/flow.js?v=202610261010"></script>

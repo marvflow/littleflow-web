@@ -56,10 +56,15 @@ propíše se do všech stránek, titulků i meta popisků.
 Den otevřených dveří z Eventy sheetu se už nepoužívá — nahradil ho pevný týdenní
 Experience Morning (pruh pod hero na každé stránce).
 
-Dny otevřených dveří zima 2027 (19. 1., 26. 1., 8. 2., 15. 2., vždy 17:00): blok `.lf-dod` v sekci
-#visit-detail (Domů, Školné, Časté otázky), proužek pod hero na Domů a volba ve formulářích
-(`data-lead="den_otevrenych_dveri"`, `?zajem=dod`). `assets/js/lf-dod.js` schová každý termín 3 h po začátku
-a po posledním celý blok i volbu. Nové termíny = upravit `data-dod-date` / `data-dod-option` v HTML.
+Dny otevřených dveří zima 2027 (19. 1., 26. 1., 8. 2., 15. 2., vždy 17:00) — stejný princip jako skolaflow.cz:
+- sekce #visit-detail (Domů, Školné, Časté otázky) = tři cesty 01/02/03: Den otevřených dveří (dlaždice s termíny
+  → klik vybere přesné datum ve formuláři), Experience Morning, Káva s ředitelkou
+- proužek s termíny pod hero na Domů
+- vyskakovací okno `#lf-promo`: nahoře DOD s nejbližším termínem („Rezervovat místo“), pod ním FFR (`data-hide-after="2027-01-31"`)
+- formuláře: „Vybírám termín“, každé datum vlastní volba (`data-lead="den_otevrenych_dveri"`, `data-dod-day`)
+- `assets/js/lf-dod.js`: minulé termíny schová 3 h po začátku, po posledním zmizí celý blok i část okna;
+  `?termin=2027-01-26` / `?zajem=dod` předvybere termín; test `?dodnow=2027-02-01`
+- nové termíny = upravit `data-dod-date` / `data-dod-day` v HTML (dlaždice, štítky, volby formuláře, okno)
 
 ## Měření
 

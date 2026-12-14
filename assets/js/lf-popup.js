@@ -105,7 +105,6 @@
     if (t.closest && t.closest('[data-promo-close]')) { close('lf_popup_close'); }
   });
 
-  if (forced) { open(); return; }
   // Lidem z placených reklam okno s cenou neukazujeme (reklama slibuje hru, ne ceník).
   // Kontroluje adresu i uložené UTM (lf-utm.js), aby se okno neukázalo ani na další stránce.
   function fromAd() {
@@ -119,7 +118,16 @@
     return false;
   }
 
-  if (expired() || seen() || location.hash === '#form' || fromAd()) return;
+  // části okna s vlastním koncem (FFR do 31. 1.) — po datu pryč
+  Array.prototype.forEach.call(el.querySelectorAll('[data-hide-after]'), function (n) {
+    var end = new Date(n.getAttribute('data-hide-after') + 'T23:59:59');
+    if (!isNaN(end) && new Date() > end) n.remove();
+  });
+  // nic k ukázání (skončila FFR i dny otevřených dveří) → okno vůbec neotvírat
+  function empty() { return !el.querySelector('.lf-promo__dod, .lf-promo__ffr'); }
+
+  if (forced && !empty()) { open(); return; }
+  if (expired() || empty() || seen() || location.hash === '#form' || fromAd()) return;
 
   var delay = Number(el.getAttribute('data-delay'));
   if (isNaN(delay) || delay < 0) delay = 0;

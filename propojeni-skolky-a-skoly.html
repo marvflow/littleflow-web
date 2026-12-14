@@ -49,7 +49,7 @@
   </script>
   <link rel="stylesheet" href="assets/css/cmp.css?v=20261009-1543">
   <link rel="stylesheet" href="assets/css/flow.css?v=20261009-1543">
-  <link rel="stylesheet" href="assets/css/little-flow.css?v=202610190947">
+  <link rel="stylesheet" href="assets/css/little-flow.css?v=202612141930">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -76,7 +76,8 @@
   </script>
   <!-- noscript pixel záměrně není: bez JS nejde ověřit souhlas s cookies -->
   <!-- End Meta Pixel Code -->
-  <script defer src="assets/js/lf-utm.js?v=202610141425-1543"></script>
+  <script defer src="assets/js/lf-utm.js?v=202612141930"></script>
+  <script defer src="assets/js/lf-dod.js?v=202612141930"></script>
   <script defer src="assets/js/lf-ads.js?v=202610261010"></script>
 </head>
 <body>
@@ -269,14 +270,27 @@
 <!-- LF-FOOTER-END -->
 
 <!-- ===== VYSKAKOVACÍ OKNO: FOUNDING FAMILY RATE ===== -->
-<div id="lf-promo" class="lf-promo" hidden data-until="2027-01-31" data-delay="0">
+<div id="lf-promo" class="lf-promo" hidden data-until="2027-02-15" data-delay="0">
   <div class="lf-promo__backdrop" data-promo-close></div>
-  <div class="lf-promo__box" role="dialog" aria-modal="true" aria-labelledby="lf-promo-title">
+  <div class="lf-promo__box" role="dialog" aria-modal="true" aria-labelledby="lf-promo-dod-title lf-promo-title">
     <div class="lf-promo__media">
       <img src="images/little-flow-ffr.jpg" alt="Děti kreslí u stolu v herně Little FLOW" width="900" height="1200" loading="lazy">
     </div>
     <div class="lf-promo__body">
       <button type="button" class="lf-promo__close" data-promo-close aria-label="Zavřít">×</button>
+      <div class="lf-promo__dod" data-dod>
+        <p class="lf-promo__eyebrow">Přijímáme do Little FLOW · 2026/27</p>
+        <h2 id="lf-promo-dod-title" class="lf-promo__title">Přijďte na <em>den otevřených dveří</em>.</h2>
+        <p class="lf-promo__lead">Projdete si školku, potkáte tým a zeptáte se na cokoli. Pro rodiče i děti.</p>
+        <p class="lf-promo__dod-date"><span>Nejbližší termín:</span> <strong data-dod-next></strong></p>
+        <p class="lf-promo__dod-more" data-dod-more>Další termíny: <span data-dod-date="2027-01-19T17:00">út 19. 1.</span><span data-dod-date="2027-01-26T17:00">út 26. 1.</span><span data-dod-date="2027-02-08T17:00">po 8. 2.</span><span data-dod-date="2027-02-15T17:00">po 15. 2.</span></p>
+        <p class="lf-promo__fine">Kapacita je omezená, přihlaste se včas.</p>
+        <div class="lf-promo__actions">
+          <button type="button" class="btn btn-primary" data-promo-cta data-dod-pick="next">Rezervovat místo →</button>
+          <button type="button" class="lf-promo__no" data-promo-close>Teď ne, díky</button>
+        </div>
+      </div>
+      <div class="lf-promo__ffr" data-hide-after="2027-01-31">
       <p class="lf-promo__eyebrow">Founding Family Rate · do 31. 1. 2027</p>
       <h2 id="lf-promo-title" class="lf-promo__title">Zvýhodněné školné pro <em>zakládající rodiny</em>.</h2>
       <p class="lf-promo__lead">Naše poděkování rodinám, které Little FLOW budují s námi od začátku.</p>
@@ -289,11 +303,12 @@
         <a href="./#form" class="btn btn-primary" data-promo-cta>Domluvit návštěvu →</a>
         <button type="button" class="lf-promo__no" data-promo-close>Teď ne, díky</button>
       </div>
+      </div>
       <p class="lf-promo__note">Varianty na 3 a 4 dny v týdnu i sourozeneckou slevu najdete ve <a href="skolne">školném</a>.</p>
     </div>
   </div>
 </div>
-<script defer src="assets/js/lf-popup.js?v=202610190947"></script>
+<script defer src="assets/js/lf-popup.js?v=202612141930"></script>
 
 <script defer src="assets/js/cmp.js?v=202610141445-1543"></script>
 <script src="assets/js/flow.js?v=202610261010"></script>

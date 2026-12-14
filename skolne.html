@@ -49,7 +49,7 @@
   </script>
   <link rel="stylesheet" href="assets/css/cmp.css?v=20261009-1543">
   <link rel="stylesheet" href="assets/css/flow.css?v=20261009-1543">
-  <link rel="stylesheet" href="assets/css/little-flow.css?v=202612141830">
+  <link rel="stylesheet" href="assets/css/little-flow.css?v=202612141930">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -76,8 +76,8 @@
   </script>
   <!-- noscript pixel záměrně není: bez JS nejde ověřit souhlas s cookies -->
   <!-- End Meta Pixel Code -->
-  <script defer src="assets/js/lf-utm.js?v=202612141830"></script>
-  <script defer src="assets/js/lf-dod.js?v=202612141830"></script>
+  <script defer src="assets/js/lf-utm.js?v=202612141930"></script>
+  <script defer src="assets/js/lf-dod.js?v=202612141930"></script>
   <script defer src="assets/js/lf-ads.js?v=202610261010"></script>
 </head>
 <body>
@@ -264,16 +264,35 @@
   </section>
 
   <!-- NÁVŠTĚVA — Experience Morning + Káva s ředitelkou -->
-  <section class="section" id="visit-detail">
+  <section class="section lf-paths-wrap" id="visit-detail">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Poznejte nás naživo</span>
         <h2 class="h-section">Přijďte na <em class="h-em">obyčejné ráno</em>.</h2>
-        <p class="lead text-center" style="margin-inline:auto;">Dvě pravidelné cesty, jak Little FLOW poznat — s dítětem, nebo sami u kávy.</p>
+        <p class="lead text-center" style="margin-inline:auto;">Vyberte si, co se vám hodí — s dítětem, nebo sami u kávy.</p>
       </div>
 
-      <div class="visit-grid">
-        <article class="visit-card visit-card--primary" id="experience-morning">
+            <!-- 01 DEN OTEVŘENÝCH DVEŘÍ — jako skolaflow.cz; minulé termíny schová assets/js/lf-dod.js -->
+      <article class="lf-dod lf-path" id="dny-otevrenych-dveri" data-dod>
+        <div class="lf-dod__text">
+          <span class="visit-card__when">vždy od 17:00</span>
+          <h3>Den otevřených dveří</h3>
+          <p>Pro rodiče i děti. Projdete si školku, potkáte tým a zeptáte se na cokoli. Kapacita je omezená, přihlaste se včas.</p>
+          <button type="button" class="btn btn-primary btn-sm" data-dod-pick="next">Rezervovat místo →</button>
+        </div>
+        <div class="lf-dod__pick">
+          <span class="lf-dod__label">Vyberte termín</span>
+          <ul class="lf-dod__dates">
+          <li data-dod-date="2027-01-19T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-01-19"><strong>19. 1.</strong><span>út · 17:00</span></button></li>
+          <li data-dod-date="2027-01-26T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-01-26"><strong>26. 1.</strong><span>út · 17:00</span></button></li>
+          <li data-dod-date="2027-02-08T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-02-08"><strong>8. 2.</strong><span>po · 17:00</span></button></li>
+          <li data-dod-date="2027-02-15T17:00"><button type="button" class="lf-dod__slot" data-dod-pick="2027-02-15"><strong>15. 2.</strong><span>po · 17:00</span></button></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="visit-grid lf-paths">
+        <article class="visit-card visit-card--primary lf-path" id="experience-morning">
           <span class="visit-card__when">každý čtvrtek · 8:30 — 10:30</span>
           <h3>Experience Morning</h3>
           <p>Vaše dítě se zapojí do skupiny a projde si běžné ráno v Little FLOW — projektový blok, rituály, učitelky. Uvidíte, jak pracujeme, místo abyste o tom jen slyšeli.</p>
@@ -284,7 +303,7 @@
           </ul>
           <a href="./#form" class="btn btn-primary btn-sm">Přijít na Experience Morning →</a>
         </article>
-        <article class="visit-card" id="kava">
+        <article class="visit-card lf-path" id="kava">
           <span class="visit-card__when">každé pondělí · 10:00 — 11:30</span>
           <h3>Káva s ředitelkou</h3>
           <p>Nespěchaný rozhovor s ředitelkou školky — program, přijímání, adaptace, školné. Pro rodiče, kteří chtějí detaily dřív, než přivedou dítě.</p>
@@ -298,21 +317,6 @@
         </article>
       </div>
 
-      <!-- DNY OTEVŘENÝCH DVEŘÍ — minulé termíny schová assets/js/lf-dod.js -->
-      <article class="lf-dod" id="dny-otevrenych-dveri" data-dod>
-        <div class="lf-dod__text">
-          <span class="visit-card__when">vždy od 17:00</span>
-          <h3>Dny otevřených dveří</h3>
-          <p>Přijďte si Little FLOW prohlédnout odpoledne — klidně s celou rodinou. Ukážeme vám třídy a zodpovíme vaše otázky.</p>
-          <a href="./?zajem=dod#form" class="btn btn-primary btn-sm">Dát vědět, že přijdeme →</a>
-        </div>
-        <ul class="lf-dod__dates">
-          <li data-dod-date="2027-01-19T17:00"><strong>19. 1.</strong><span>úterý</span></li>
-          <li data-dod-date="2027-01-26T17:00"><strong>26. 1.</strong><span>úterý</span></li>
-          <li data-dod-date="2027-02-08T17:00"><strong>8. 2.</strong><span>pondělí</span></li>
-          <li data-dod-date="2027-02-15T17:00"><strong>15. 2.</strong><span>pondělí</span></li>
-        </ul>
-      </article>
     </div>
   </section>
 
