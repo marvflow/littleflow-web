@@ -52,7 +52,7 @@
   </script>
   <link rel="stylesheet" href="../assets/css/cmp.css?v=20261009-1543">
   <link rel="stylesheet" href="../assets/css/flow.css?v=20261009-1543">
-  <link rel="stylesheet" href="../assets/css/little-flow.css?v=202610190947">
+  <link rel="stylesheet" href="../assets/css/little-flow.css?v=202612141830">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -79,7 +79,8 @@
   </script>
   <!-- noscript pixel záměrně není: bez JS nejde ověřit souhlas s cookies -->
   <!-- End Meta Pixel Code -->
-  <script defer src="../assets/js/lf-utm.js?v=202610141425-1543"></script>
+  <script defer src="../assets/js/lf-utm.js?v=202612141830"></script>
+  <script defer src="../assets/js/lf-dod.js?v=202612141830"></script>
   <script defer src="../assets/js/lf-ads.js?v=202610261010"></script>
 </head>
 <body>
@@ -196,6 +197,7 @@
           </p>
         </article>
       </div>
+      <p class="lf-dod-strip" data-dod><strong>Open Days</strong> <span class="lf-dod-strip__dates"><span data-dod-date="2027-01-19T17:00">19 Jan</span><span data-dod-date="2027-01-26T17:00">26 Jan</span><span data-dod-date="2027-02-08T17:00">8 Feb</span><span data-dod-date="2027-02-15T17:00">15 Feb</span></span> <span class="lf-dod-strip__time">always at 5 PM</span> <a href="#open-days">More →</a></p>
     </div>
   </section>
 
@@ -504,7 +506,7 @@
       <div class="section-head">
         <span class="eyebrow">Come and see for yourself</span>
         <h2 class="h-section">Meet us in <em class="h-em">a real morning</em>.</h2>
-        <p class="lead text-center" style="margin-inline:auto;">Not a staged open day. Two easy ways to get to know Little FLOW — with your child, or over coffee on your own.</p>
+        <p class="lead text-center" style="margin-inline:auto;">Two regular ways to get to know Little FLOW — with your child, or over coffee on your own.</p>
       </div>
 
       <div class="visit-grid">
@@ -532,6 +534,22 @@
           <a href="#form" class="btn btn-secondary btn-sm">Book a coffee →</a>
         </article>
       </div>
+
+      <!-- DNY OTEVŘENÝCH DVEŘÍ — minulé termíny schová assets/js/lf-dod.js -->
+      <article class="lf-dod" id="open-days" data-dod>
+        <div class="lf-dod__text">
+          <span class="visit-card__when">always at 5 PM</span>
+          <h3>Open Days</h3>
+          <p>Come and see Little FLOW in the afternoon — the whole family is welcome. We will show you around and answer your questions.</p>
+          <a href="#form" class="btn btn-primary btn-sm">Let us know you are coming →</a>
+        </div>
+        <ul class="lf-dod__dates">
+          <li data-dod-date="2027-01-19T17:00"><strong>19 Jan</strong><span>Tuesday</span></li>
+          <li data-dod-date="2027-01-26T17:00"><strong>26 Jan</strong><span>Tuesday</span></li>
+          <li data-dod-date="2027-02-08T17:00"><strong>8 Feb</strong><span>Monday</span></li>
+          <li data-dod-date="2027-02-15T17:00"><strong>15 Feb</strong><span>Monday</span></li>
+        </ul>
+      </article>
     </div>
   </section>
 
@@ -583,6 +601,7 @@
           <select class="form-select" id="ms-interest" name="zajem" required>
             <option value="" disabled selected>— Choose —</option>
             <option data-lead="experience_morning">Experience Morning (every Thursday, 8:30 — 10:30)</option>
+            <option data-lead="den_otevrenych_dveri" data-dod-option="2027-01-19T17:00=19 Jan|2027-01-26T17:00=26 Jan|2027-02-08T17:00=8 Feb|2027-02-15T17:00=15 Feb">Open Day (19 Jan, 26 Jan, 8 Feb, 15 Feb, 5 PM)</option>
             <option data-lead="kava_s_vedenim">Coffee with Management (every Monday · 10:00 — 11:30)</option>
             <option data-lead="individualni_schuzka">An individual meeting</option>
             <option data-lead="informace">Just send me information</option>

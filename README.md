@@ -56,6 +56,11 @@ propíše se do všech stránek, titulků i meta popisků.
 Den otevřených dveří z Eventy sheetu se už nepoužívá — nahradil ho pevný týdenní
 Experience Morning (pruh pod hero na každé stránce).
 
+Dny otevřených dveří zima 2027 (19. 1., 26. 1., 8. 2., 15. 2., vždy 17:00): blok `.lf-dod` v sekci
+#visit-detail (Domů, Školné, Časté otázky), proužek pod hero na Domů a volba ve formulářích
+(`data-lead="den_otevrenych_dveri"`, `?zajem=dod`). `assets/js/lf-dod.js` schová každý termín 3 h po začátku
+a po posledním celý blok i volbu. Nové termíny = upravit `data-dod-date` / `data-dod-option` v HTML.
+
 ## Měření
 
 - **Meta Pixel `2178706149380188`** (dataset „Little FLOW web“, od 10/2026). Kód v `<head>` každé stránky

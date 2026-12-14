@@ -52,7 +52,7 @@
   </script>
   <link rel="stylesheet" href="assets/css/cmp.css?v=20261009-1543">
   <link rel="stylesheet" href="assets/css/flow.css?v=20261009-1543">
-  <link rel="stylesheet" href="assets/css/little-flow.css?v=202610190947">
+  <link rel="stylesheet" href="assets/css/little-flow.css?v=202612141830">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -79,7 +79,8 @@
   </script>
   <!-- noscript pixel záměrně není: bez JS nejde ověřit souhlas s cookies -->
   <!-- End Meta Pixel Code -->
-  <script defer src="assets/js/lf-utm.js?v=202610141425-1543"></script>
+  <script defer src="assets/js/lf-utm.js?v=202612141830"></script>
+  <script defer src="assets/js/lf-dod.js?v=202612141830"></script>
   <script defer src="assets/js/lf-ads.js?v=202610261010"></script>
 </head>
 <body>
@@ -203,7 +204,7 @@
       <div class="section-head">
         <span class="eyebrow">Poznejte nás naživo</span>
         <h2 class="h-section">Přijďte na <em class="h-em">obyčejné ráno</em>.</h2>
-        <p class="lead text-center" style="margin-inline:auto;">Žádný nacvičený den otevřených dveří. Dvě cesty, jak Little FLOW poznat — s dítětem, nebo sami u kávy.</p>
+        <p class="lead text-center" style="margin-inline:auto;">Dvě pravidelné cesty, jak Little FLOW poznat — s dítětem, nebo sami u kávy.</p>
       </div>
 
       <div class="visit-grid">
@@ -231,6 +232,22 @@
           <a href="#form" class="btn btn-secondary btn-sm">Domluvit kávu →</a>
         </article>
       </div>
+
+      <!-- DNY OTEVŘENÝCH DVEŘÍ — minulé termíny schová assets/js/lf-dod.js -->
+      <article class="lf-dod" id="dny-otevrenych-dveri" data-dod>
+        <div class="lf-dod__text">
+          <span class="visit-card__when">vždy od 17:00</span>
+          <h3>Dny otevřených dveří</h3>
+          <p>Přijďte si Little FLOW prohlédnout odpoledne — klidně s celou rodinou. Ukážeme vám třídy a zodpovíme vaše otázky.</p>
+          <a href="#form" class="btn btn-primary btn-sm">Dát vědět, že přijdeme →</a>
+        </div>
+        <ul class="lf-dod__dates">
+          <li data-dod-date="2027-01-19T17:00"><strong>19. 1.</strong><span>úterý</span></li>
+          <li data-dod-date="2027-01-26T17:00"><strong>26. 1.</strong><span>úterý</span></li>
+          <li data-dod-date="2027-02-08T17:00"><strong>8. 2.</strong><span>pondělí</span></li>
+          <li data-dod-date="2027-02-15T17:00"><strong>15. 2.</strong><span>pondělí</span></li>
+        </ul>
+      </article>
     </div>
   </section>
 
@@ -282,6 +299,7 @@
           <select class="form-select" id="ms-interest" name="zajem" required>
             <option value="" disabled selected>— Vyberte —</option>
             <option data-lead="experience_morning">Experience Morning (každý čtvrtek, 8:30 — 10:30)</option>
+            <option data-lead="den_otevrenych_dveri" data-dod-option="2027-01-19T17:00=19. 1.|2027-01-26T17:00=26. 1.|2027-02-08T17:00=8. 2.|2027-02-15T17:00=15. 2.">Den otevřených dveří (19. 1., 26. 1., 8. 2., 15. 2., od 17:00)</option>
             <option data-lead="kava_s_vedenim">Kávu s ředitelkou (každé pondělí · 10:00 — 11:30)</option>
             <option data-lead="individualni_schuzka">Individuální schůzku</option>
             <option data-lead="informace">Zatím jen poslat informace</option>

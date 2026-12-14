@@ -8,6 +8,7 @@
        kava / coffee   → Káva s ředitelkou
        schuzka / meeting → Individuální schůzka
        info            → Zatím jen informace
+       dod / open-day  → Den otevřených dveří
      (zajem=skolka nic nepředvybírá — na littleflow.cz je všechno školka)
    - uloží i fbclid (+ čas příchodu) pro parametr fbc u Lead události
    - nic z toho nejsou cookies ani osobní údaje; sessionStorage zmizí
@@ -21,7 +22,8 @@
     experience: 'experience_morning', em: 'experience_morning', 'experience-morning': 'experience_morning',
     kava: 'kava_s_vedenim', coffee: 'kava_s_vedenim',
     schuzka: 'individualni_schuzka', meeting: 'individualni_schuzka',
-    info: 'informace', informace: 'informace'
+    info: 'informace', informace: 'informace',
+    dod: 'den_otevrenych_dveri', 'open-day': 'den_otevrenych_dveri', openday: 'den_otevrenych_dveri'
   };
 
   function get(k) { try { return sessionStorage.getItem('lf_' + k); } catch (e) { return null; } }
